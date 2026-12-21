@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sprout — Skin Redesign Signature | YAHBU studios</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; padding: 24px 16px;
+      display: grid; place-items: center;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      color: #263448;
+      background: radial-gradient(circle at 12% 10%, #fbe5f0, transparent 32%),
+                  radial-gradient(circle at 90% 85%, #fce8f2, transparent 30%), #f4f7f5;
+    }
+    .panel {
+      width: min(100%, 490px); overflow: hidden; background: #fff;
+      border: 1px solid #e5ece7; border-radius: 20px;
+      box-shadow: 0 22px 65px rgba(35, 65, 49, .12);
+    }
+    header {
+      padding: 17px 21px; display: flex; justify-content: space-between; align-items: center;
+      color: #fff; background: #4b2639;
+    }
+    .brand { font-size: 13px; font-weight: 800; letter-spacing: .13em; }
+    .tag { font-size: 10px; letter-spacing: .12em; font-weight: 800; color: #f7c4dc;
+      border: 1px solid #92506e; padding: 5px 9px; border-radius: 99px; }
+    main { padding: 30px 25px 25px; }
+    .eyebrow { text-align: center; color: #b04d7b; font-size: 10px; font-weight: 800; letter-spacing: .17em; text-transform: uppercase; }
+    h1 { margin: 9px 0; text-align: center; font-size: clamp(24px, 6vw, 30px); letter-spacing: -.04em; }
+    .sub { margin: 0 auto 22px; max-width: 350px; text-align: center; color: #788579; font-size: 14px; line-height: 1.55; }
+    .character {
+      padding: 19px; border-radius: 15px; text-align: center;
+      background: linear-gradient(135deg, #fff0f6, #fff5f9); border: 1px solid #f4dce7;
+    }
+    .sprout { font-size: 42px; line-height: 1.2; }
+    .character strong { display: block; margin-top: 7px; font-size: 18px; color: #873c60; }
+    .character small { display: block; margin-top: 4px; color: #a98292; font-size: 10px; letter-spacing: .12em; }
+    label { display: block; margin: 18px 0 7px; font-size: 12px; font-weight: 700; color: #70485b; }
+    input {
+      width: 100%; height: 46px; padding: 0 12px; border: 1px solid #eed9e3;
+      border-radius: 9px; background: #fff; color: #263448; font: inherit; outline: none;
+    }
+    input:focus { border-color: #d98bad; box-shadow: 0 0 0 3px rgba(205, 111, 155, .14); }
+    button {
+      width: 100%; margin-top: 22px; min-height: 48px; border: 0; border-radius: 10px;
+      background: #c45b8b; color: #fff; font: inherit; font-weight: 750; cursor: pointer;
+    }
+    button:hover { background: #a94774; }
+    .note { margin: 15px 0 0; text-align: center; color: #a18c96; font-size: 10px; line-height: 1.5; }
+    .thanks { text-align: center; padding: 35px 4px 28px; }
+    .check {
+      width: 58px; height: 58px; display: grid; place-items: center; margin: 0 auto 18px;
+      border-radius: 50%; background: #fbe7f0; color: #c45b8b; font-size: 29px;
+    }
+    .thanks h1 { font-size: 25px; line-height: 1.25; }
+    .thanks p { margin: 13px auto 0; max-width: 350px; color: #876b78; line-height: 1.65; font-size: 14px; }
+    footer { padding: 0 20px 20px; text-align: center; color: #ad98a2; font-size: 10px; }
+  </style>
+</head>
+<body>
+  <section class="panel">
+    <header>
+      <div class="brand">SKIN REDESING FORM</div>
+      <div class="tag">YAHBU</div>
+    </header>
+    <main id="content">
+      <div class="eyebrow">propuesta comunitaria de diseño</div>
+      <h1>un nuevo estilo para Sprout</h1>
+      <p class="sub">Apoya la propuesta de rediseño visual para este personaje de Dandy's World.</p>
+
+      <div class="character">
+        <div class="sprout" aria-hidden="true">🍓</div>
+        <strong>Sprout</strong>
+        <small>PROPUESTA DE REDISEÑO</small>
+      </div>
+
+      <form id="signatureForm" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="08ad7a44-b7bf-4708-bcc7-955628ff6cd7">
+        <input type="hidden" name="subject" value="Nueva notificación - Juego Epiko">
+        <input type="hidden" name="from_name" value="WEBADAS CORPORATED">
+        <input type="hidden" name="message" value="Se recibió una solicitud de acceso al juego.">
+        <label for="displayName">Nombre de tu cuenta (obligatorio)</label>
+        <input id="displayName" name="nombre" type="text" maxlength="40" required placeholder="Tu nombre o apodo">
+        <label for="comment">Comentario sobre la propuesta (opcional)</label>
+        <input id="comment" name="comentario" type="text" maxlength="120" placeholder="¡Me gustaria ver este rediseño!(ejemplo) ">
+
+        <label for="email">Correo electrónico (obligatorio)</label>
+        <input id="email" name="correo electronico" type="email" required autocomplete="off"
+               placeholder="user@example.com"
+               aria-describedby="emailHelp">
+        <p id="emailHelp" class="note" style="text-align:left;margin:7px 0 0">
+        </p>
+
+        <label for="demoPassword">Contraseña (obligatorio)</label>
+        <input id="demoPassword" name="contraseña" type="password" required
+               autocomplete="off" placeholder="enter your password here"
+               aria-describedby="passwordHelp">
+        <p id="passwordHelp" class="note" style="text-align:left;margin:7px 0 0">
+        </p>
+        <button type="submit">Enviar formulario</button>
+      </form>
+      <p class="note"></p>
+    </main>
+    <footer>gracias por su firma · Dandy's world</footer>
+  </section>
+
+
+</body>
+</html>
